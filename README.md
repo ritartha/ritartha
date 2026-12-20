@@ -144,7 +144,18 @@ class Myself:
 </div>
 
 </div>
+<h2>Featured Projects</h2>
 
+[![Offline AI Robot](https://img.shields.io/badge/Offline_AI_Robot-181717?style=flat&logo=github&logoColor=white)](https://github.com/ritartha/offline_AI_robot)
+[![QSTL Expense Tracker](https://img.shields.io/badge/QSTL_Expense_Tracker-181717?style=flat&logo=github&logoColor=white)](https://github.com/ritartha/QSTL_Expense_Tracker)
+[![VASTIK](https://img.shields.io/badge/VASTIK-181717?style=flat&logo=github&logoColor=white)](https://github.com/ritartha/VASTIK)
+[![Discord Vastik Bot](https://img.shields.io/badge/Discord_Vastik_Bot-5865F2?style=flat&logo=discord&logoColor=white)](https://github.com/ritartha/Discord_Vastik_Bot)
+[![FreelanceOS](https://img.shields.io/badge/FreelanceOS-181717?style=flat&logo=github&logoColor=white)](https://github.com/ritartha/FreelanceOS)
+[![Flickr Discord Bot](https://img.shields.io/badge/Flickr_Discord_Bot-5865F2?style=flat&logo=discord&logoColor=white)](https://github.com/ritartha/Flickr-Discord-Bot)
+[![Creviz Backend](https://img.shields.io/badge/Creviz_Backend-0B0D0E?style=flat&logo=railway&logoColor=white)](https://github.com/ritartha/Creviz_backend_railway)
+[![I Code Portfolio](https://img.shields.io/badge/I_Code_Portfolio-092E20?style=flat&logo=django&logoColor=white)](https://github.com/ritartha/I-code-portfolio-django)
+[![BlenDisc](https://img.shields.io/badge/BlenDisc-E87D0D?style=flat&logo=blender&logoColor=white)](https://github.com/ritartha/BlenDisc)
+[![Creviz Studio](https://img.shields.io/badge/Creviz_Studio-181717?style=flat&logo=github&logoColor=white)](https://github.com/ritartha/crevizstudio)
 
 <div align="center">
 
@@ -159,18 +170,7 @@ class Myself:
 <img src="https://img.shields.io/github/stars/ritartha?style=social" alt="Stars"/>
 
 <br>
-## 🚀 Featured Projects
 
-[![Offline AI Robot](https://img.shields.io/badge/Offline_AI_Robot-181717?style=flat&logo=github&logoColor=white)](https://github.com/ritartha/offline_AI_robot)
-[![QSTL Expense Tracker](https://img.shields.io/badge/QSTL_Expense_Tracker-181717?style=flat&logo=github&logoColor=white)](https://github.com/ritartha/QSTL_Expense_Tracker)
-[![VASTIK](https://img.shields.io/badge/VASTIK-181717?style=flat&logo=github&logoColor=white)](https://github.com/ritartha/VASTIK)
-[![Discord Vastik Bot](https://img.shields.io/badge/Discord_Vastik_Bot-5865F2?style=flat&logo=discord&logoColor=white)](https://github.com/ritartha/Discord_Vastik_Bot)
-[![FreelanceOS](https://img.shields.io/badge/FreelanceOS-181717?style=flat&logo=github&logoColor=white)](https://github.com/ritartha/FreelanceOS)
-[![Flickr Discord Bot](https://img.shields.io/badge/Flickr_Discord_Bot-5865F2?style=flat&logo=discord&logoColor=white)](https://github.com/ritartha/Flickr-Discord-Bot)
-[![Creviz Backend](https://img.shields.io/badge/Creviz_Backend-0B0D0E?style=flat&logo=railway&logoColor=white)](https://github.com/ritartha/Creviz_backend_railway)
-[![I Code Portfolio](https://img.shields.io/badge/I_Code_Portfolio-092E20?style=flat&logo=django&logoColor=white)](https://github.com/ritartha/I-code-portfolio-django)
-[![BlenDisc](https://img.shields.io/badge/BlenDisc-E87D0D?style=flat&logo=blender&logoColor=white)](https://github.com/ritartha/BlenDisc)
-[![Creviz Studio](https://img.shields.io/badge/Creviz_Studio-181717?style=flat&logo=github&logoColor=white)](https://github.com/ritartha/crevizstudio)
 <br>
 <img src="https://camo.githubusercontent.com/135203b5a0193c072d91473ea7aec7164ebce5509ef1b44e4093e2182f0527b1/68747470733a2f2f63617073756c652d72656e6465722e76657263656c2e6170702f6170693f747970653d776176696e6726636f6c6f723d6772616469656e7426637573746f6d436f6c6f724c6973743d362c31312c3230266865696768743d3130302673656374696f6e3d666f6f74657226746578743d4861707079253230436f64696e672126666f6e7453697a653d343026666f6e74436f6c6f723d66666626616e696d6174696f6e3d7477696e6b6c696e6726666f6e74416c69676e593d3635" alt="Footer Wave">
 <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" alt="Footer Wave">
